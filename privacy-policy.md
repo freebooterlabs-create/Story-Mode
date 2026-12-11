@@ -1,6 +1,20 @@
 # Local Story Studio: Privacy Policy
 
-Last updated: 11 December 2026
+Last updated: 11 December 2026 (version 2)
+
+## Who we are
+
+Local Story Studio is made and looked after by Freebooter Labs, an independent software developer.
+
+- Developer: Freebooter Labs
+- Email: freebooterlabs@gmail.com
+- Website: https://freebooterlabs-create.github.io/Story-Mode/
+
+For help, privacy questions, feedback or concerns about this app, write to that email.
+
+## Age
+
+Local Story Studio is only for people aged 18 or older. People under 18 may not use it, even with a parent's or guardian's permission. The app asks you to confirm your age the first time you open it. By using it, you confirm that you are at least 18.
 
 ## What stays on your phone
 
@@ -8,23 +22,35 @@ Your stories, characters, props, settings and videos are saved on your own devic
 
 Videos leave your phone only when you save or share them yourself. Text you copy for ChatGPT, Claude, Gemini or another AI goes there only when you paste it.
 
+## Delete your data
+
+You can delete everything the app has stored on your device: open the menu, choose **Privacy**, then **Delete all app data**. This removes your saved characters and props, the videos kept inside the app, the voice files, temporary files and your settings. It cannot be undone, and the app asks you to confirm first.
+
+Videos you already saved or shared outside the app, for example in your gallery, are not removed. Delete those yourself.
+
+Deleting the app's data does not delete information that Start.io, our advertising provider, has already collected. See the next section.
+
 ## Internet and version check
 
 The app needs an internet connection. It reads small files from GitHub to see whether your version still works and whether this policy or the terms have changed. GitHub sees your IP address when it does.
 
-## Ads
+## Ads and your choice
 
-The app uses Start.io Services to show ads. To do this, Start.io collects and uses information from your device, which can include your advertising ID, IP address, approximate location, device model, operating system, mobile carrier and information about installed apps. It may share this with its advertising partners.
+The app is free and is paid for by ads from Start.io. Start.io may collect and process information from your device, such as your advertising ID, IP address, approximate location, device model, operating system, mobile carrier and information about installed apps. It uses this for advertising, analytics and to prevent fraud, and may share it with its advertising partners.
+
+The first time you open the app, you choose between **personalised ads** and **no personalised ads**. This choice is separate from agreeing to this policy. We pass your choice to Start.io. If you decline, you may still see ads, but they should not be personalised.
+
+You can change your choice at any time: open the menu, choose **Privacy**, and switch personalised ads on or off. You can also reset your advertising ID, or turn off personalised ads, in your phone's settings.
+
+To ask Start.io about information it processes itself, contact Start.io:
 
 - [Start.io Privacy Policy](https://www.start.io/policy/privacy-policy/)
 - [Start.io Services terms](https://www.start.io/startio-services/)
 - [Start.io data partners](https://www.start.io/startio-data-partners-list/)
 
-You can reset or delete your advertising ID, or turn off personalised ads, in your phone's settings.
+## Your privacy rights
 
-## Age
-
-The app is not intended for anyone under 18 without a parent's permission.
+Depending on where you live, you may have rights over your personal data, such as to ask what is held, or to have it corrected or deleted. We hold almost nothing about you, because your stories stay on your phone. Write to freebooterlabs@gmail.com with any request or concern about this app.
 
 ## Changes
 
@@ -32,4 +58,4 @@ If this policy changes, the new version will be on this page, with a new date at
 
 ## Contact
 
-Questions: freebooterlabs@gmail.com
+Freebooter Labs, freebooterlabs@gmail.com
