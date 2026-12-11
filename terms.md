@@ -1,12 +1,14 @@
 # Local Story Studio: Terms and Conditions
 
-Last updated: 11 December 2026
+Last updated: 11 December 2026 (version 2)
 
 By using Local Story Studio, you agree to these terms.
 
+Local Story Studio is made and looked after by Freebooter Labs, an independent software developer. Email: freebooterlabs@gmail.com. Website: https://freebooterlabs-create.github.io/Story-Mode/
+
 ## Who can use it
 
-You must be 18 or older, or have a parent's permission.
+You must be 18 or older. People under 18 may not use the app, even with a parent's or guardian's permission. The app asks you to confirm your age the first time you open it, and by using it you confirm that you are at least 18.
 
 ## Your stories are your responsibility
 
@@ -21,7 +23,11 @@ Local Story Studio is a tool. **You** choose or write the stories, and **you** m
 
 ## Ads
 
-The app is free and shows ads.
+The app is free and shows ads from Start.io. You choose whether the ads are personalised, when you first open the app, and you can change that in the menu under **Privacy**. See the Privacy Policy for details.
+
+## Your data
+
+Your stories and videos stay on your phone. You can delete everything the app stores in the menu, under **Privacy**, then **Delete all app data**. The Privacy Policy explains what this does and does not remove.
 
 ## Updates and availability
 
@@ -37,4 +43,4 @@ If these terms change, the new version will be on this page, with a new date at 
 
 ## Contact
 
-Questions or complaints: freebooterlabs@gmail.com
+Freebooter Labs, freebooterlabs@gmail.com. Questions, feedback or complaints are welcome.
