@@ -1,6 +1,6 @@
 # Local Story Studio: Terms and Conditions
 
-Last updated: 11 December 2026 (version 2)
+Last updated: 14 December 2026 (version 3)
 
 By using Local Story Studio, you agree to these terms.
 
@@ -20,6 +20,15 @@ Local Story Studio is a tool. **You** choose or write the stories, and **you** m
 - We do not see, check, approve or own what you make. If your video breaks someone's rights or a law, that is your responsibility, not ours.
 - The app is not connected with or endorsed by any film studio or other company whose work you might mention.
 - If you use ChatGPT, Claude, Gemini or another service to write a story, that service's own terms apply.
+
+## Your phone while making videos
+
+Your phone does all the work of drawing and making the video. This uses a lot of power and can take a long time, especially for long videos.
+
+- Your phone may get warm or hot, run slower, and use a lot of battery.
+- Videos, and the temporary files made along the way, need free space on your phone.
+- Stop if your phone gets too hot. Do not make videos while it is covered, in direct sun, or if its battery is damaged.
+- You use the app on your own device at your own risk. As far as the law allows, we are not responsible for heat, battery wear, lost data or other damage to your device.
 
 ## Ads
 

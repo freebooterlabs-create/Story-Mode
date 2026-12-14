@@ -10,7 +10,7 @@ Made by Freebooter Labs. Questions: freebooterlabs@gmail.com
 
 ## 1. Get a story
 
-Write a story, or ask any AI (ChatGPT, Claude, Gemini or another) to write one. In the app, tap **Copy prompt** and paste it into the AI. The prompt tells the AI how to write the story so the app can read it: numbered lines, each followed by a scene line.
+Write a story, or ask any AI (ChatGPT, Claude, Gemini or another) to write one. In the app, tap **Prompt my idea**, type your story title, copy the prompt and paste it into the AI. The prompt tells the AI how to write the story so the app can read it: numbered lines, each followed by a scene line.
 
 ## 2. Paste it into the app
 

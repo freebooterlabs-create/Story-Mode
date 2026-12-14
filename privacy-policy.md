@@ -1,6 +1,10 @@
 # Local Story Studio: Privacy Policy
 
-Last updated: 11 December 2026 (version 2)
+Last updated: 14 December 2026 (version 3)
+
+## A note about your phone
+
+Videos are made on your phone, so it may get warm or hot and use a lot of battery, especially for long videos. See "Your phone while making videos" in the Terms.
 
 ## Who we are
 
