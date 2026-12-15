@@ -6,6 +6,7 @@
   "versions": [
     { "version": 89, "status": "update", "message": "", "link": "" },
     { "version": 90, "status": "update", "message": "", "link": "" },
-    { "version": 91, "status": "active", "message": "", "link": "" }
+    { "version": 91, "status": "update", "message": "", "link": "" },
+    { "version": 92, "status": "active", "message": "", "link": "" }
   ]
 }
