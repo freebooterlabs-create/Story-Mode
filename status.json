@@ -1,11 +1,11 @@
 {
   "status": "active",
-  "latest": 90,
-  "message": "A new version is ready. Please download version 90 to keep using the app.",
-  "link": "",
+  "latest": 91,
+  "message": "A new version is ready. Please download version 91 to keep using the app.",
+  "link": "https://freebooterlabs.itch.io/local-story-studio",
   "versions": [
     { "version": 89, "status": "update", "message": "", "link": "" },
-    { "version": 90, "status": "active", "message": "", "link": "" },
+    { "version": 90, "status": "update", "message": "", "link": "" },
     { "version": 91, "status": "active", "message": "", "link": "" }
   ]
 }
