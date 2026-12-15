@@ -57,7 +57,7 @@ To ask about information Unity or Start.io process themselves, contact them:
 
 The Android app can count how it is used, with Google Analytics for Firebase, a service from Google. This is **off** unless you allow it. The app asks you the first time you open it, and you can change your choice at any time: open the menu, choose **Privacy**, and switch usage counts on or off.
 
-If you allow it, Google receives information such as when the app is opened and for how long, how many videos are made and saved and how long they are, your phone model, Android version, language, country and approximate area, and an identifier for this installation of the app. Your stories, story titles, characters and videos are not sent. We use the counts to understand how many people use the app and to improve it.
+If you allow it, Google receives information such as when the app is opened and for how long, how many videos are made and saved and how long they are, which ad network showed an ad or had none and why, your phone model, Android version, language, country and approximate area, and an identifier for this installation of the app. Your stories, story titles, characters and videos are not sent. We use the counts to understand how many people use the app and to improve it.
 
 Google processes this information under its own terms. See [Privacy and security in Firebase](https://firebase.google.com/support/privacy) and the [Google Privacy Policy](https://policies.google.com/privacy).
 
