@@ -1,6 +1,6 @@
 # Local Story Studio: Privacy Policy
 
-Last updated: 14 December 2026 (version 4)
+Last updated: 14 December 2026 (version 5)
 
 ## A note about your phone
 
@@ -32,7 +32,7 @@ You can delete everything the app has stored on your device: open the menu, choo
 
 Videos you already saved or shared outside the app, for example in your gallery, are not removed. Delete those yourself.
 
-Deleting the app's data does not delete information that Start.io, our advertising provider, has already collected. See the next section.
+Deleting the app's data does not delete information that Unity and Start.io, our advertising providers, have already collected. See the next section.
 
 ## Internet and version check
 
@@ -40,14 +40,15 @@ The app needs an internet connection. It reads small files from GitHub to see wh
 
 ## Ads and your choice
 
-The app is free and is paid for by ads from Start.io. Start.io may collect and process information from your device, such as your advertising ID, IP address, approximate location, device model, operating system, mobile carrier and information about installed apps. It uses this for advertising, analytics and to prevent fraud, and may share it with its advertising partners.
+The app is free and is paid for by ads from Unity Ads and Start.io. The app asks Unity Ads for an ad first, and Start.io when Unity has none. These companies may collect and process information from your device, such as your advertising ID, IP address, approximate location, device model, operating system, mobile carrier and information about installed apps. They use this for advertising, analytics and to prevent fraud, and may share it with their advertising partners.
 
-The first time you open the app, you choose between **personalised ads** and **no personalised ads**. This choice is separate from agreeing to this policy. We pass your choice to Start.io. If you decline, you may still see ads, but they should not be personalised.
+The first time you open the app, you choose between **personalised ads** and **no personalised ads**. This choice is separate from agreeing to this policy. We pass your choice to Unity Ads and Start.io. If you decline, you may still see ads, but they should not be personalised.
 
 You can change your choice at any time: open the menu, choose **Privacy**, and switch personalised ads on or off. You can also reset your advertising ID, or turn off personalised ads, in your phone's settings.
 
-To ask Start.io about information it processes itself, contact Start.io:
+To ask about information Unity or Start.io process themselves, contact them:
 
+- [Unity Privacy Policy for players and app users](https://unity.com/legal/game-player-and-app-user-privacy-policy)
 - [Start.io Privacy Policy](https://www.start.io/policy/privacy-policy/)
 - [Start.io Services terms](https://www.start.io/startio-services/)
 - [Start.io data partners](https://www.start.io/startio-data-partners-list/)

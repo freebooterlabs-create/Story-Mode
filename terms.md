@@ -1,6 +1,6 @@
 # Local Story Studio: Terms and Conditions
 
-Last updated: 14 December 2026 (version 3)
+Last updated: 14 December 2026 (version 4)
 
 By using Local Story Studio, you agree to these terms.
 
@@ -32,7 +32,7 @@ Your phone does all the work of drawing and making the video. This uses a lot of
 
 ## Ads
 
-The app is free and shows ads from Start.io. You choose whether the ads are personalised, when you first open the app, and you can change that in the menu under **Privacy**. See the Privacy Policy for details.
+The app is free and shows ads from Unity Ads and Start.io. You choose whether the ads are personalised, when you first open the app, and you can change that in the menu under **Privacy**. See the Privacy Policy for details.
 
 ## Your data
 
