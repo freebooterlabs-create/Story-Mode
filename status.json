@@ -1,6 +1,10 @@
 {
   "status": "active",
-  "latest": 0,
-  "message": "",
-  "link": ""
+  "latest": 90,
+  "message": "A new version is ready. Please download version 90 to keep using the app.",
+  "link": "",
+  "versions": [
+    { "version": 89, "status": "update", "message": "", "link": "" },
+    { "version": 90, "status": "active", "message": "", "link": "" }
+  ]
 }
